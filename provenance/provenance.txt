@@ -1,0 +1,33 @@
+Open Virtual Story Framework — 官方溯源声明 / Official Provenance
+================================================================
+项目 / Project      : 故事框架资料站
+作者 / Author       : 筑梦师1874 (Dream Builder 1874)
+官方站点 / Official : https://openvirtualstory.cn , https://www.openvirtualstory.cn
+源仓库 / Repo       : https://github.com/dream-builder1874/open-virtual-story-frame-provenance
+上线日期 / Launch   : 2026-12-17
+网站版本 / Version  : v1.2.0
+清单生成 / Generated: 2026-12-18T15:18:13
+内容指纹 / Content fingerprint (SHA-256):
+  e1b9a24721ce5a06f4e163dbd181ab3c5fed18a066ccf13fc4045ec62a6e0fd9
+签名规范版本 / Schema: ovsf-provenance/1
+规范化载荷 SHA-256   : e440ebe871734bcdd0d3284f31f1db1e70a80a5dc28753d381705224d94fdd75
+签名算法 / Signature : RSA-SHA256 (PKCS#1 v1.5)
+签名值 / Signature (base64):
+  dQvj28hdsY4dlHP/ozzXN14bZqXsstKh1z8db3KLdKGcCNMyTyVRh9XFKzM2FCj0PxeTZIQ+HUxOWIwoRBTs6Ut6YrS2Zo/IXJtwgvm9HvesGw9vwH35m1/XzNM/3AfrMaLIYKG16o+UtSN2a0dws0Re5+GmhDQnNcgOzf/vxBq/SQFMiaUIjpCjFBueBm832zKNkF1o+xTMHMBh+5qng8Qx59w2mQZ+6RMiREj4oMpJA4EPIv1j0mLJsDU94U5gopu/T3urBXua9bEt5hdWcP5RVGEgH5xqqql00los4MgC+4yrCYoV1o11OVQhadJkMIZML098sI2ZeYCI3f1ikw==
+公钥 / Public key      : /provenance-public.pem
+机器可读 / JSON        : /provenance.json
+规范化载荷 / Payload   : /provenance-payload.json
+
+验证 / Verify:
+  openssl dgst -sha256 -verify provenance_public.pem \
+    -signature sig.bin provenance_payload.json
+  （sig.bin 为上面 base64 解码后的二进制）
+
+声明 / Statement:
+  本网站内容、设计与程序由筑梦师1874原创；官方站点仅 openvirtualstory.cn、www.openvirtualstory.cn，其他域名上的相同内容均非官方。The content, design and code of this site were created by Dream Builder 1874; official sites are only openvirtualstory.cn, www.openvirtualstory.cn. Identical content on other domains is unofficial.
+
+官方站点仅为上述域名；如在其他域名发现相同内容并声称原创，
+请以本文件、源仓库提交记录与公钥签名验证结果为准。
+Official sites are only the domains listed above. If identical content appears
+on another domain claiming originality, rely on this file, the source repository
+commit history and the public-key signature verification.
